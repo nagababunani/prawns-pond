@@ -1,0 +1,8 @@
+{
+  "name": "Remix AquaSense",
+  "description": "AI Based Smart Aquaculture Management System for pond water color analysis, prawn disease detection, and smart feed advisory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
